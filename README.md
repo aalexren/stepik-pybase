@@ -1,6 +1,8 @@
 # Программирование на Python
 *Курс на платформе `stepik.org`. Ссылка на курс: [https://stepik.org/course/67](https://stepik.org/course/67).*
 
+*The additional MITNC-1.0 terms apply only to original solution material described in [LICENSE-SCOPE.md](LICENSE-SCOPE.md); the existing [MIT license](LICENSE) remains in place.*
+
 ---
 
 # Неделя 2. «Циклы. Строки. Списки»
